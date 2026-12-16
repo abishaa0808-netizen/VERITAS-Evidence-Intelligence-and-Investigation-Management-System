@@ -1,0 +1,9 @@
+{
+    "java.project.sourcePaths": [
+        "."
+    ],
+    "java.project.referencedLibraries": [
+        "mysql-connector-j-26.10.0.jar",
+        "c:\\veritas\\mysql-connector-j-26.10.0.jar"
+    ]
+}
