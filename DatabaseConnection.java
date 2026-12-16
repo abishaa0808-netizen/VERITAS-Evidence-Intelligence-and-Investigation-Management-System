@@ -9,7 +9,12 @@ public class DatabaseConnection {
 
         String url = "jdbc:mysql://localhost:3306/veritas_db";
         String username = "root";
-        String password = "Agustin@2588";
+        String password = System.getenv("VERITAS_DB_PASSWORD");
+
+        if (password == null || password.isEmpty()) {
+            throw new SQLException("Database password is not configured!");
+        }
+
 
         return DriverManager.getConnection(url, username, password);
     }
